@@ -1,0 +1,91 @@
+/* Importar la fuente desde Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+/* Estilo general para el contenedor de la tabla */
+#pdf-table-container {
+    background-color: #ffffff; /* Fondo blanco */
+    border: 1px solid #ddd; /* Borde gris claro */
+    border-radius: 8px; /* Bordes redondeados */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Sombra ligera */
+    padding: 20px; /* Espaciado interno */
+    max-width: 900px; /* Ancho máximo */
+    margin: 20px auto; /* Centrado horizontal y separación vertical */
+    font-family: 'Poppins', sans-serif; /* Aplicar la nueva fuente */
+  }
+  
+  /* Título */
+  #pdf-table-container h1 {
+    font-size: 24px;
+    color: #333;
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: 600; /* Usar fuente más gruesa para el título */
+  }
+  
+  /* Resumen */
+  #pdf-table-container .pdf-summary {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+  }
+  
+  #pdf-table-container .pdf-summary img {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+  }
+  
+  #pdf-table-container .pdf-summary p {
+    font-size: 16px;
+    color: #555;
+    margin: 0;
+    line-height: 1.5; /* Mejora la legibilidad */
+  }
+  
+  /* Tabla */
+  #pdf-table-container .pdf-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    margin-bottom: 150px; /* Más espacio debajo de la tabla */
+    font-size: 14px; /* Tamaño de texto para la tabla */
+  }
+  
+  #pdf-table-container .pdf-table th, 
+  #pdf-table-container .pdf-table td {
+    text-align: left;
+    padding: 12px;
+    border: 1px solid #ddd;
+  }
+  
+  #pdf-table-container .pdf-table th {
+    background-color: #007BFF;
+    color: white;
+    font-weight: 600; /* Usar fuente más gruesa en encabezados */
+  }
+  
+  #pdf-table-container .pdf-table tr:nth-child(even) {
+    background-color: #f2f2f2;
+  }
+  
+  #pdf-table-container .pdf-table td {
+    color: #333;
+  }
+  
+  /* Botones de descarga */
+  #pdf-table-container .pdf-table a {
+    display: inline-block;
+    padding: 6px 12px;
+    background-color: #28a745;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 14px;
+    transition: background-color 0.3s ease;
+    font-weight: 400; /* Fuente normal para los botones */
+  }
+  
+  #pdf-table-container .pdf-table a:hover {
+    background-color: #218838;
+  }

@@ -1,0 +1,315 @@
+/* Base Styles */
+header, header nav, header ul, header li, header span {
+  font-size: 10px;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  background-color: #3586ff; /* Color 1 */
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  border: none;
+}
+
+header {
+  display: flex; /* Flexbox para organizar el contenido */
+  align-items: center; /* Centra verticalmente los elementos */
+  justify-content: space-between; /* Logo a la izquierda, menú centrado */
+  height: 80px; /* Ajusta la altura del header */
+  padding: 0; /* Elimina espacio extra */
+  background-color: #3586ff; /* Fondo azul claro */
+}
+
+/* Logo Styles */
+header .logo-container {
+  display: flex;
+  align-items: center; /* Centra el logo verticalmente */
+  padding-left: 1rem; /* Ajusta el espacio a la izquierda */
+}
+
+header .logo {
+  max-height: 50px; /* Tamaño máximo del logo */
+  width: auto; /* Mantiene la proporción del logo */
+}
+
+
+/* Navbar Styles */
+header .navbar {
+  flex-grow: 1;
+  display: flex;
+  justify-content: center; /* Centra el menú horizontalmente */
+}
+
+header .navbar-container {
+  list-style: none;
+  display: flex;
+  align-items: center; /* Alinea los botones verticalmente */
+  margin: 0;
+  padding: 0;
+  background-color: #8d7eeb; /* Fondo azul oscuro */
+}
+
+header .navbar-item {
+  padding: 0.5rem 1rem; /* Espaciado interno */
+  font-size: 1.5rem;
+  background-color: #ffffff; /* Fondo blanco para los botones */
+  font-weight: bold;
+  text-align: center;
+  color: rgb(1, 17, 198);
+  cursor: pointer;
+  transition: all 0.7s ease;
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center; /* Centra el texto verticalmente */
+  justify-content: center; /* Centra el contenido horizontalmente */
+}
+
+header .navbar-item:hover {
+  transform: rotateY(180deg); /* Animación al pasar el mouse */
+}
+
+header .navbar-item:hover > .navbar-container_sub {
+  transform: rotateY(180deg) scaleY(1);
+  opacity: 1;
+  visibility: visible;
+}
+
+header .navbar-container_sub {
+  position: absolute;
+  width: 100%;
+  list-style: none;
+  border-radius: 0 0 5px 5px;
+  top: 100%;
+  left: 0;
+  padding: 0;
+  transform: rotateY(180deg) scaleY(0);
+  transform-origin: top;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.7s ease;
+  box-shadow: 0 0 19px 11px rgba(0, 0, 0, 0.2);
+}
+
+/* Submenu Styles */
+header .navbar-item_sub {
+  padding: 0.5rem;
+  font-size: 1.2rem;
+  background-color: transparent;
+  position: relative;
+  overflow: hidden;
+  color: rgb(22, 118, 203);
+  text-align: end;
+  transition: color 0.3s ease-in;
+}
+
+header .navbar-item_sub:hover {
+  color: #ffffff; /* Color 4 */
+}
+
+/* Hover effects for submenu */
+header .navbar-item_sub::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -2;
+  background-color: #ffffff; /* Fondo blanco */
+}
+
+header .navbar-item_sub::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 120%;
+  width: 120%;
+  height: 100%;
+  z-index: -1;
+  background-color: #446ffb; /* Fondo azul claro */
+  transform: skewX(-30deg);
+  transform-origin: right;
+  transition: all 0.3s ease-in;
+}
+
+header .navbar-item_sub:hover::before {
+  left: -10%;
+}
+
+/* Label for submenu */
+header .navbar-item_label {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  padding: inherit;
+  font-size: 1.2rem;
+  font-weight: bold;
+  text-align: right;
+  transform: scaleY(0) rotateY(180deg);
+  transform-origin: top;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.4s ease 0.1s;
+  background-color: #4478fb; /* Fondo azul intermedio */
+  color: #ffffff;
+}
+
+header .navbar-item:hover > .navbar-item_label {
+  transform: scaleY(1) rotateY(180deg);
+  opacity: 1;
+  visibility: visible;
+}
+
+/* Mobile Styles */
+header .menu-toggle {
+  display: none;
+}
+
+header .menu-label {
+  display: none; /* Oculta el botón por defecto */
+  font-size: 1.5rem;
+  background-color: #4478fb;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  text-align: center;
+  margin-bottom: 1rem; /* Espacio debajo del botón */
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  header {
+      flex-direction: column; /* Cambia a diseño vertical */
+      align-items: center; /* Centra el contenido horizontalmente */
+      height: auto; /* Ajusta la altura automáticamente */
+      padding: 1rem 0; /* Espacio extra arriba y abajo */
+  }
+
+  header .logo-container {
+      justify-content: center; /* Centra el logo horizontalmente */
+      padding-left: 0; /* Elimina el espacio izquierdo */
+      margin-bottom: 0.5rem; /* Espacio entre el logo y el botón */
+  }
+
+  header .menu-label {
+      display: flex; /* Muestra el botón hamburguesa */
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      background-color: #4478fb;
+      color: white;
+      padding: 0.5rem 1rem;
+      border-radius: 5px;
+      cursor: pointer;
+      text-align: center;
+      margin-bottom: 1rem; /* Espacio debajo del botón */
+      width: 90%; /* Botón más estrecho */
+      max-width: 300px; /* Limita el ancho máximo */
+  }
+
+  header .navbar {
+      width: 100%; /* Ocupa todo el ancho disponible */
+      position: relative;
+  }
+
+  .navbar-item a {
+    text-decoration: none;
+}
+
+
+  header .navbar-container {
+      flex-direction: column; /* Coloca los elementos en columna */
+      align-items: center; /* Centra los elementos */
+      position: absolute;
+      top: 100%; /* Posiciona el menú justo debajo del header */
+      left: 0;
+      width: 100%; /* El menú ocupa todo el ancho */
+      background-color: #8d7eeb;
+      transform: translateY(-100%);
+      opacity: 0;
+      visibility: hidden;
+      transition: all 0.3s ease-in-out;
+      z-index: 1000; /* Asegura que el menú esté por encima del contenido */
+  }
+
+  #menu-toggle:checked ~ nav .navbar-container {
+      transform: translateY(0); /* Despliega el menú */
+      opacity: 1;
+      visibility: visible;
+      display: flex;
+  }
+
+  header .navbar-item {
+      width: 100%; /* Cada botón ocupa todo el ancho */
+      text-align: center; /* Centra el texto de los botones */
+      padding: 1rem; /* Espaciado interno más grande */
+      border-bottom: 1px solid #ffffff; /* Separador entre botones */
+      background-color: #ffffff;
+      color: rgb(1, 17, 198);
+      font-size: 1.2rem;
+      font-weight: bold;
+      transition: background-color 0.3s ease;
+      position: relative; /* Habilita el posicionamiento de submenús */
+  }
+
+  header .navbar-item:hover {
+      background-color: #d6d6d6; /* Cambia de color al pasar el mouse */
+  }
+
+  header .navbar-container_sub {
+      display: none; /* Oculta los submenús inicialmente */
+      position: relative; /* Submenú se posiciona dentro del flujo */
+      width: 100%; /* Los submenús llenan el ancho */
+      background-color: #ffffff; /* Fondo blanco */
+      padding: 0; /* Elimina padding */
+      margin: 0; /* Elimina márgenes */
+  }
+
+  header .navbar-item:hover > .navbar-container_sub,
+  header .navbar-item:focus-within > .navbar-container_sub {
+      display: block; /* Muestra el submenú cuando se enfoca o pasa el mouse */
+  }
+
+  header .navbar-item_sub {
+      padding: 0.5rem 1rem;
+      font-size: 1rem;
+      color: rgb(113, 159, 198);
+      text-align: center;
+      width: 100%;
+      transition: background-color 0.3s ease;
+  }
+
+  header .navbar-item_sub:hover {
+      background-color: #d6d6d6; /* Cambia el fondo al pasar el mouse */
+  }
+}
+
+@media (max-width: 480px) {
+  header .logo {
+      max-height: 40px; /* Reduce el tamaño del logo */
+  }
+
+  header .menu-label {
+      font-size: 1.2rem; /* Reduce el tamaño del botón */
+      padding: 0.4rem 0.8rem; /* Reduce el espaciado interno */
+  }
+
+  header .navbar-item {
+      font-size: 1rem; /* Reduce el tamaño de fuente */
+      padding: 0.8rem; /* Reduce el espaciado interno */
+  }
+
+  header .navbar-container_sub {
+      padding: 0.4rem 1rem; /* Ajusta el espaciado de los submenús */
+  }
+
+  header .navbar-item_sub {
+      font-size: 0.9rem; /* Reduce el tamaño de los elementos del submenú */
+  }
+}
+
+
+
+

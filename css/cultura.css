@@ -1,0 +1,587 @@
+@import url('https://fonts.googleapis.com/css?family=Fira+Sans:400,500,600,700,800');
+
+* {
+  box-sizing: border-box;
+}
+
+#sc {
+  background-color: #4695a1;
+  background-image: linear-gradient(147deg, #405dbd 0%, #38bffd 74%);
+  min-height: 100vh;
+  font-family: 'Fira Sans', sans-serif;
+  display: flex;
+}
+
+#sc .blog-slider {
+  width: 95%;
+  position: relative;
+  max-width: 800px;
+  margin: auto;
+  background: #fff;
+  box-shadow: 0px 14px 80px rgba(34, 35, 58, 0.2);
+  padding: 25px;
+  border-radius: 25px;
+  height: 400px;
+  transition: all 0.3s;
+}
+
+#sc .blog-slider__wrp {
+  display: flex;
+  flex-wrap: nowrap;
+}
+
+#sc .blog-slider__item {
+  display: flex;
+  align-items: center;
+}
+
+#sc .blog-slider__img {
+  width: 300px;
+  flex-shrink: 0;
+  height: 300px;
+  background-image: linear-gradient(147deg, #fe8a39 0%, #fd3838 74%);
+  box-shadow: 4px 13px 30px 1px rgba(33, 146, 227, 0.2);
+  border-radius: 20px;
+  overflow: hidden;
+  transform: translateX(-80px);
+}
+
+#sc .blog-slider__img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    opacity: 1; /* Cambiado de 0 a 1 para hacerlas visibles inicialmente */
+    border-radius: 20px;
+    transition: opacity 0.3s, transform 0.3s; /* Se mantiene la transición para efectos suaves */
+  }
+  
+
+#sc .blog-slider__content {
+  padding-right: 25px;
+}
+
+#sc .blog-slider__code {
+  color: #7b7992;
+  margin-bottom: 15px;
+  display: block;
+  font-weight: 500;
+}
+
+#sc .blog-slider__title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #0d0925;
+  margin-bottom: 20px;
+}
+
+#sc .blog-slider__text {
+  color: #4e4a67;
+  margin-bottom: 30px;
+  line-height: 1.5em;
+}
+
+#sc .blog-slider__button {
+  display: inline-flex;
+  background-image: linear-gradient(147deg, #10cb90 0%, #3d5fbd 74%);
+  padding: 15px 35px;
+  border-radius: 50px;
+  color: #fff;
+  box-shadow: 0px 14px 80px rgba(85, 88, 218, 0.4);
+  text-decoration: none;
+  font-weight: 500;
+  justify-content: center;
+  text-align: center;
+  letter-spacing: 1px;
+}
+
+#sc .blog-slider__pagination {
+  position: absolute;
+  z-index: 21;
+  right: 20px;
+  width: 11px !important;
+  text-align: center;
+  left: auto !important;
+  top: 50%;
+  bottom: auto !important;
+  transform: translateY(-50%);
+}
+
+#sc .swiper-pagination-bullet {
+  width: 11px;
+  height: 11px;
+  display: block;
+  border-radius: 10px;
+  background: #062744;
+  opacity: 0.2;
+  transition: all 0.3s;
+}
+
+#sc .swiper-pagination-bullet-active {
+  opacity: 1;
+  background: #38f0fd;
+  height: 30px;
+  box-shadow: 0px 0px 20px rgba(252, 56, 56, 0.3);
+}
+
+/* RESPONSIVE DESIGN */
+
+/* Tablets */
+@media (max-width: 992px) {
+    #sc .blog-slider {
+      padding: 20px;
+    }
+  
+    #sc .blog-slider__img {
+      max-width: 250px;
+    }
+  
+    #sc .blog-slider__title {
+      font-size: 20px;
+    }
+  
+    #sc .blog-slider__text {
+      font-size: 14px;
+    }
+  
+    #sc .blog-slider__button {
+      font-size: 14px;
+      padding: 8px 20px;
+    }
+  }
+  
+  /* Móviles */
+  @media (max-width: 576px) {
+    #sc {
+      padding: 10px;
+    }
+  
+    #sc .blog-slider {
+      padding: 15px;
+    }
+  
+    #sc .blog-slider__img {
+      max-width: 200px;
+    }
+  
+    #sc .blog-slider__title {
+      font-size: 18px;
+    }
+  
+    #sc .blog-slider__text {
+      font-size: 12px;
+    }
+  
+    #sc .blog-slider__button {
+      font-size: 12px;
+      padding: 6px 15px;
+    }
+  }
+
+/* Variables */
+#li {
+    --primary: #3F51B5;
+    --dark-primary: #303F9F;
+    --light-primary: #C5CAE9;
+    --text: #FFFFFF;
+    --primary-text: #212121;
+    --secondary-text: #757575;
+    --accent: #FF4081;
+  }
+  
+  #li section {
+    padding: 100px 0;
+  }
+  
+  #li html, #li body {
+    overflow-x: hidden;
+  }
+  
+  #li body {
+    font-family: 'Roboto', sans-serif;
+    font-size: 17px;
+    font-weight: 400;
+    background-color: #E5E5E7;
+  }
+  
+  #li h1 {
+    font-size: 200%;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-weight: 400;
+  }
+  
+  #li header {
+    background: var(--primary);
+    color: var(--text);
+    padding: 150px 0;
+  }
+  
+  #li header p {
+    font-family: 'Allura', cursive;
+    color: rgba(255, 255, 255, 0.2);
+    margin-bottom: 0;
+    font-size: 60px;
+    margin-top: -30px;
+  }
+  
+  #li .timeline {
+    position: relative;
+  }
+  
+  #li .timeline::before {
+    content: '';
+    background: var(--light-primary);
+    width: 5px;
+    height: 95%;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+  
+  #li .timeline-item {
+    width: 100%;
+    margin-bottom: 70px;
+  }
+  
+  #li .timeline-item:nth-child(even) .timeline-content {
+    float: right;
+    padding: 40px 30px 10px 30px;
+  }
+  
+  #li .timeline-item:nth-child(even) .timeline-content .date {
+    right: auto;
+    left: 0;
+  }
+  
+  #li .timeline-item:nth-child(even) .timeline-content::after {
+    content: '';
+    position: absolute;
+    border-style: solid;
+    width: 0;
+    height: 0;
+    top: 30px;
+    left: -15px;
+    border-width: 10px 15px 10px 0;
+    border-color: transparent #f5f5f5 transparent transparent;
+  }
+  
+  #li .timeline-item::after {
+    content: '';
+    display: block;
+    clear: both;
+  }
+  
+  #li .timeline-content {
+    position: relative;
+    width: 45%;
+    padding: 10px 30px;
+    border-radius: 4px;
+    background: #f5f5f5;
+    box-shadow: 0 20px 25px -15px rgba(0, 0, 0, 0.3);
+  }
+  
+  #li .timeline-content::after {
+    content: '';
+    position: absolute;
+    border-style: solid;
+    width: 0;
+    height: 0;
+    top: 30px;
+    right: -15px;
+    border-width: 10px 0 10px 15px;
+    border-color: transparent transparent transparent #f5f5f5;
+  }
+  
+  #li .timeline-img {
+    width: 30px;
+    height: 30px;
+    background: var(--primary);
+    border-radius: 50%;
+    position: absolute;
+    left: 50%;
+    margin-top: 25px;
+    margin-left: -15px;
+  }
+  
+  #li a {
+    background: var(--primary);
+    color: var(--text);
+    padding: 8px 20px;
+    text-transform: uppercase;
+    font-size: 14px;
+    margin-bottom: 20px;
+    margin-top: 10px;
+    display: inline-block;
+    border-radius: 2px;
+    box-shadow: 0 1px 3px -1px rgba(0, 0, 0, 0.6);
+    text-decoration: none;
+  }
+  
+  #li a:hover, #li a:active, #li a:focus {
+    background: #2C3A9F; /* Oscurecido manualmente */
+    color: var(--text);
+  }
+  
+  #li .timeline-card {
+    padding: 0 !important;
+  }
+  
+  #li .timeline-card p {
+    padding: 0 20px;
+  }
+  
+  #li .timeline-card a {
+    margin-left: 20px;
+  }
+  
+  #li .timeline-item .timeline-img-header {
+    background: linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.4)), url('https://picsum.photos/1000/800/?random') center center no-repeat;
+    background-size: cover;
+  }
+  
+  #li .timeline-img-header {
+    height: 200px;
+    position: relative;
+    margin-bottom: 20px;
+  }
+  
+  #li .timeline-img-header h2 {
+    color: var(--text);
+    position: absolute;
+    bottom: 5px;
+    left: 20px;
+  }
+  
+  #li blockquote {
+    margin-top: 30px;
+    color: var(--secondary-text);
+    border-left: 4px solid var(--primary);
+    padding: 0 20px;
+  }
+  
+  #li .date {
+    background: var(--accent);
+    display: inline-block;
+    color: var(--text);
+    padding: 10px;
+    position: absolute;
+    top: 0;
+    right: 0;
+  }
+  
+  /* Responsiveness */
+  @media screen and (max-width: 768px) {
+    #li .timeline::before {
+      left: 50px;
+    }
+  
+    #li .timeline-img {
+      left: 50px;
+    }
+  
+    #li .timeline-content {
+      max-width: 100%;
+      width: auto;
+      margin-left: 70px;
+    }
+  
+    #li .timeline-item:nth-child(even) .timeline-content {
+      float: none;
+    }
+  
+    #li .timeline-item:nth-child(odd) .timeline-content::after {
+      content: '';
+      position: absolute;
+      border-style: solid;
+      width: 0;
+      height: 0;
+      top: 30px;
+      left: -15px;
+      border-width: 10px 15px 10px 0;
+      border-color: transparent #f5f5f5 transparent transparent;
+    }
+  }
+
+/* Import font */
+@import url('https://fonts.googleapis.com/css?family=Lato:400,700');
+
+/* Color variables */
+:root {
+  --white: #ececec;
+  --black: #333333;
+  --yellow: #0ee0e4;
+  --purple: #677bea;
+  --colorPrimary: var(--yellow);
+  --colorSecondary: var(--purple);
+}
+
+/* Estilo específico para el contenedor .bbt */
+.bbt {
+  display: flex;
+  justify-content: center;
+  gap: 2rem; /* Más espacio entre botones */
+  margin-bottom: 15rem; /* Espacio adicional respecto al footer */
+  padding-top: 4rem; /* Más espacio superior para visibilidad */
+}
+
+.bbt .btn {
+  position: relative;
+  letter-spacing: 0.25em;
+  padding: 1.5rem 3rem; /* Botones más grandes */
+  background: transparent;
+  outline: none;
+  font-size: 28px;
+  font-family: "Lato", sans-serif; /* Aseguramos que la fuente Lato se aplique */
+  color: var(--black);
+  text-decoration: none;
+}
+
+.bbt .btn::after,
+.bbt .btn::before {
+  content: "";
+  position: absolute;
+  height: 100%;
+  width: 50%; /* Ajuste para que los cuadros ocupen justo la mitad del botón */
+  transform: skewX(30deg);
+  transition: all 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  z-index: -2;
+}
+
+.bbt .btn::before {
+  background-color: var(--yellow);
+  top: -1.5rem;
+  left: 0; /* El cuadro izquierdo comienza justo desde el borde del botón */
+}
+
+.bbt .btn::after {
+  background-color: var(--purple);
+  top: 1.5rem;
+  left: 50%; /* El cuadro derecho comienza donde termina el izquierdo */
+}
+
+.bbt .btn:hover::before,
+.bbt .btn:hover::after {
+  top: 0;
+  transform: skewX(0deg);
+}
+
+.bbt .btn:hover::after {
+  left: 50%; /* Asegura que ambos cuadros se unan perfectamente */
+}
+
+.bbt .btn:hover::before {
+  left: 0; /* Mantiene el cuadro izquierdo en su lugar */
+}
+
+/* Media Queries para diseño Responsive */
+@media (max-width: 768px) {
+    .bbt {
+      flex-direction: column; /* Botones en columna para pantallas pequeñas */
+      align-items: center; /* Centra los botones */
+      gap: 1.5rem; /* Reduce el espacio entre botones */
+      margin-bottom: 4rem; /* Ajusta el margen inferior */
+      padding-top: 3rem; /* Ajusta el espacio superior */
+    }
+  
+    .bbt .btn {
+      padding: 1rem 2rem; /* Reduce el tamaño de los botones */
+      font-size: 24px; /* Reduce el tamaño de la fuente */
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .bbt {
+      gap: 1rem; /* Espacio aún menor entre botones */
+      margin-bottom: 3rem; /* Ajuste para pantallas extra pequeñas */
+      padding-top: 2rem; /* Menor espacio superior */
+    }
+  
+    .bbt .btn {
+      padding: 0.75rem 1.5rem; /* Botones más pequeños */
+      font-size: 20px; /* Fuente más pequeña */
+    }
+  }
+
+/* Ocultar contenido por defecto */
+.content {
+  display: none;
+  margin-bottom: 90px;
+}
+/* Mostrar contenido seleccionado */
+.content.active {
+  display: block;
+}
+
+.bbt .btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #007BFF;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+.bbt .btn:hover {
+  background-color: #0056b3;
+}
+
+/* Estilos para cualquier contenedor de contenido */
+.content {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  background-color: #f9f9f9;
+}
+
+/* Estilo para las secciones */
+.content .water-section {
+  display: flex;
+  align-items: center;
+  margin: 20px 0;
+  background-color: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+/* Estilo para las imágenes */
+.content .water-section .image {
+  flex: 1;
+  min-width: 200px;
+  max-width: 300px;
+}
+
+.content .water-section .image img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Estilo para el texto */
+.content .water-section .text {
+  flex: 2;
+  padding: 20px;
+}
+
+.content .water-section .text h2 {
+  color: #007BFF;
+  margin-bottom: 10px;
+}
+
+.content .water-section .text p {
+  font-size: 16px;
+  line-height: 1.5;
+  color: #333;
+}
+
+/* Alternar disposición: imágenes a la izquierda/derecha */
+.content .water-section:nth-child(odd) {
+  flex-direction: row;
+}
+
+.content .water-section:nth-child(even) {
+  flex-direction: row-reverse;
+}
