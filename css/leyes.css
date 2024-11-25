@@ -1,0 +1,52 @@
+.pdf-download {
+    padding: 20px;
+    background-color: #f0f8ff; /* Azul claro como fondo */
+    text-align: center;
+    font-family: Arial, sans-serif;
+  }
+  
+  .pdf-download .container {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #ffffff; /* Fondo blanco dentro del contenedor */
+    border: 1px solid #d1e7ff; /* Azul suave para el borde */
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  .pdf-download h2 {
+    font-size: 1.8rem;
+    color: #0056b3; /* Azul fuerte para el encabezado */
+    margin-bottom: 15px;
+  }
+  
+  .pdf-download p {
+    font-size: 1rem;
+    color: #555555; /* Gris para el texto descriptivo */
+    margin-bottom: 20px;
+  }
+  
+  .pdf-download .pdf-link a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    background-color: #0056b3; /* Azul fuerte para el botón */
+    color: #ffffff; /* Blanco para el texto */
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 1rem;
+    transition: background-color 0.3s ease;
+  }
+  
+  .pdf-download .pdf-link a:hover {
+    background-color: #003d80; /* Azul más oscuro para el hover */
+  }
+  
+  .pdf-download .pdf-link img {
+    width: 30px;
+    height: auto;
+    margin-right: 10px;
+  }
+  
